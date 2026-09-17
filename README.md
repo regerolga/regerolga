@@ -2,10 +2,14 @@
 
 Senior performance marketer in Berlin. 10+ years in B2B tech marketing across cloud, AI infrastructure and communications platforms.
 
-- **Nebius (2022–2026):** built digital marketing from scratch for a cloud & AI infrastructure company: paid media architecture, conversion tracking (none existed before), reporting. For the last two years, a one-person performance marketing operation with a multi-million-euro budget
-- **Before that:** Yandex.Cloud, Voximplant, Mango
-- **Channels:** Google Ads, Meta, LinkedIn, X, TikTok, plus organic/SEO
-- I automate the operational work around campaigns: spend pacing, dashboards, tracking setup, change logs, CRM hand-offs
+- **Senior Digital Marketing Manager**, cloud & AI infrastructure provider (2022–2026): built digital marketing from scratch — paid media architecture, conversion tracking (none existed before), reporting. For the last two years, a one-person performance marketing operation with a multi-million-euro budget
+- **Performance Marketing Lead B2B**, enterprise cloud platform (2020–2022)
+- **Head of Digital Marketing**, global CPaaS platform (2019–2020): built the function from scratch, team of 6
+- **Head of Digital Marketing / Digital Marketing Manager**, B2B telecom & cloud communications provider (2016–2019)
+
+**Channels:** Google Ads, Meta, LinkedIn, X, TikTok, plus organic/SEO
+
+I automate the operational work around campaigns: spend pacing, dashboards, tracking setup, change logs, CRM hand-offs.
 
 **Portfolio:** [automation-portfolio](https://github.com/regerolga-markt/automation-portfolio)
 
