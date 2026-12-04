@@ -11,7 +11,7 @@ Senior performance marketer in Berlin. 10+ years in B2B tech marketing across cl
 
 I automate the operational work around campaigns: spend pacing, dashboards, tracking setup, change logs, CRM hand-offs.
 
-**Portfolio:** [automation-portfolio](https://github.com/regerolga-markt/automation-portfolio)
+**Portfolio:** [automation-portfolio](https://github.com/regerolga/automation-portfolio)
 
 **Stack:** Google Ads · Meta · LinkedIn Ads · TikTok · GTM · GA4 · HubSpot · Windsor.ai · Make.com · Claude API · Apps Script · Python · Ahrefs
 
