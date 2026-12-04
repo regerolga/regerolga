@@ -2,7 +2,7 @@
 
 Senior performance marketer in Berlin. 10+ years in B2B tech marketing across cloud, AI infrastructure and communications platforms.
 
-- **Senior Digital Marketing Manager, Nebius** (2022–2026): built digital marketing from scratch for a cloud & AI infrastructure company — paid media architecture, conversion tracking (none existed before), reporting. For the last two years, a one-person performance marketing operation with a multi-million-euro budget
+- **Senior Performance Marketing Manager, Nebius** (2022–2026): built digital marketing from scratch for a cloud & AI infrastructure company — paid media architecture, conversion tracking (none existed before), reporting. For the last two years, a one-person performance marketing operation with a multi-million-euro budget
 - **Performance Marketing Lead B2B, Yandex.Cloud** (2020–2022)
 - **Head of Digital Marketing, Voximplant** (2019–2020): built the function from scratch, team of 6
 - **Digital Marketing Manager, Mango Telecom** (2016–2019)
